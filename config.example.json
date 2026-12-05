@@ -1,0 +1,8 @@
+{
+  "layout": {
+    "cor": "#f1c40f",
+    "prefixo": "",
+    "rodape": "Kronix"
+  },
+  "observacao": "O layout real e configurado por servidor com /setlayout."
+}

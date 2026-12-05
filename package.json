@@ -1,0 +1,20 @@
+{
+  "name": "kronix",
+  "version": "1.0.0",
+  "description": "Bot Discord de pontos, ranking, mutes temporarios e logs.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "test": "node src/test-harness.js && node src/ponto/test.js && node src/ponto/refresh.test.js && node src/config/test.js && node src/moderation/mute.test.js && node src/diagnostics.test.js && node src/pontos/test.js && node src/absence/test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.0.3",
+    "discord.js": "^14.27.0",
+    "dotenv": "^16.4.7"
+  }
+}

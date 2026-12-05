@@ -1,0 +1,20 @@
+# Arquivos que NÃO vão para a Square Cloud no upload (sintaxe igual ao .gitignore).
+
+# Dependências: a Square Cloud roda "npm install" no Linux. A pasta local tem o
+# better-sqlite3 compilado para Windows e faria o bot falhar ao iniciar.
+node_modules/
+
+# Segredos: configure DISCORD_TOKEN, DISCORD_CLIENT_ID e BACKUP_CHANNEL_ID
+# nas variáveis de ambiente do painel da Square Cloud.
+.env
+.env.*
+!.env.example
+
+# Banco de dados e backups: enviar de novo SOBRESCREVE os dados de produção.
+# Para levar o banco atual no PRIMEIRO deploy, envie data/bot.db pelo gerenciador
+# de arquivos do painel (com o bot parado) em vez de remover esta linha.
+data/
+
+# Lixo local
+*.log
+.vscode/
